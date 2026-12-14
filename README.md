@@ -1,8 +1,6 @@
 ### Arne Nordmann
 
-Robotics systems engineering, open-source robotics - ROS/ROS 2, micro-ROS[^1], System Modes[^2]. More: [arne-nordmann.de](https://arne-nordmann.de)
-
-[LinkedIn](https://de.linkedin.com/in/arnenordmann) · [Mastodon](https://det.social/@arnenordmann)
+Robotics systems engineering, open-source robotics - ROS/ROS 2, micro-ROS[^1], System Modes[^2]. More: [arne-nordmann.de](https://arne-nordmann.de), [LinkedIn](https://de.linkedin.com/in/arnenordmann)
 
 Currently active repos: [agent-model-reset](https://github.com/norro/agent-model-reset), [dslzoo](https://github.com/norro/dslzoo)
 
