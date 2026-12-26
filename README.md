@@ -4,6 +4,8 @@ Robotics systems engineering, open-source robotics - ROS/ROS 2, micro-ROS[^1], S
 
 Currently active repos: [agent-model-reset](https://github.com/norro/agent-model-reset), [dslzoo](https://github.com/norro/dslzoo)
 
+[stb-tool](https://github.com/norro/stb-tool) (private) provides read-only structural checks for Familienbande family-tree files.
+
 Past projects I contributed to include [diagnostics](https://github.com/ros/diagnostics), [rclc](https://github.com/ros2/rclc), [micro-ROS diagnostics](https://github.com/micro-ROS/micro_ros_diagnostics) and [System Modes](https://github.com/micro-ROS/system_modes)
 
 [^1]: Co-author, micro-ROS chapter in *ROS: The Complete Reference* (Springer, 2023). [DOI](https://doi.org/10.1007/978-3-031-09062-2_2)
