@@ -2,7 +2,7 @@
 
 Robotics systems engineering, open-source robotics - ROS/ROS 2, micro-ROS[^1], system modes[^2]. More: [arne-nordmann.de](https://arne-nordmann.de), [LinkedIn](https://de.linkedin.com/in/arnenordmann)
 
-I maintain [system modes](https://github.com/micro-ROS/system_modes), which I originally co-developed, and recently released version 0.10.0 for ROS 2 Rolling and Lyrical. I also occasionally contribute to [ROS diagnostics](https://github.com/ros/diagnostics).
+I maintain [system modes](https://github.com/micro-ROS/system_modes), which I originally co-developed. I also occasionally contribute to [ROS diagnostics](https://github.com/ros/diagnostics) and [micro-ROS](https://github.com/micro-ROS/).
 Currently active repos: [agent-model-reset](https://github.com/norro/agent-model-reset), [dslzoo](https://github.com/norro/dslzoo), [stb-tool](https://github.com/norro/stb-tool) (python tool for inspecting, validating, and reserializing Familienbande STB files).
 
 Past projects I contributed to include [rclc](https://github.com/ros2/rclc) and [micro-ROS diagnostics](https://github.com/micro-ROS/micro_ros_diagnostics).
